@@ -1,0 +1,39 @@
+\documentclass[11pt]{article}
+\usepackage[numbers]{natbib}
+\usepackage[
+    paperwidth = 20.8cm,
+    paperheight = 27.8cm,
+    top = 2cm,
+    bottom = 2cm,
+    left = 3.2cm,
+    right = 3.2cm
+]{geometry}
+
+\title{\textbf{\LaTeX}}
+\author{Name}
+\date{\textit{2\textsuperscript{nd} December, 2026}}
+
+\begin{document}
+\maketitle
+\section*{Table : }
+\begin{table}[hbtp]
+    \centering
+    \label{tab:tierlist-table}
+    \begin{tabular}{|c|c|c|c|}
+    \hline
+    Name & Class & Tier & Region\\
+    \hline
+    Mizaki Yumi & \textbf{3} & \textit{SS} & Japan\\
+    \hline
+    Alina Morozova & \textbf{1} & \textit{SSS} & Russia\\
+    \hline
+    \end{tabular}
+    \caption{Tierlist Table}
+\end{table}
+
+\section*{Bib : }
+References from: \citep{meiko2020,arisa}
+
+\bibliographystyle{plainnat}
+\bibliography{references}
+\end{document}
