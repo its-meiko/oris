@@ -1,0 +1,17 @@
+# Executables
+*.exe
+*.out
+a.out
+
+# Object files
+*.o
+*.obj
+
+# Libraries
+*.a
+*.so
+*.dll
+
+# Build directories
+build/
+bin/
